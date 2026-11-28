@@ -1,0 +1,147 @@
+{
+  "V1": {
+    "psi": 1.5588374855764329,
+    "alert": true,
+    "missing_rate": 0.0
+  },
+  "V3": {
+    "psi": 1.5111568400710063,
+    "alert": true,
+    "missing_rate": 0.0
+  },
+  "V28": {
+    "psi": 1.0145681246405096,
+    "alert": true,
+    "missing_rate": 0.0
+  },
+  "V11": {
+    "psi": 0.47156982313434187,
+    "alert": true,
+    "missing_rate": 0.0
+  },
+  "V25": {
+    "psi": 0.4677088252420006,
+    "alert": true,
+    "missing_rate": 0.0
+  },
+  "V15": {
+    "psi": 0.3824775119879778,
+    "alert": true,
+    "missing_rate": 0.0
+  },
+  "V22": {
+    "psi": 0.3382696366145145,
+    "alert": true,
+    "missing_rate": 0.0
+  },
+  "V5": {
+    "psi": 0.3303355108044808,
+    "alert": true,
+    "missing_rate": 0.0
+  },
+  "V23": {
+    "psi": 0.236340431792689,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V4": {
+    "psi": 0.2160540253700615,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V24": {
+    "psi": 0.21317535646570313,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V26": {
+    "psi": 0.2131216243330304,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V21": {
+    "psi": 0.18181197726818604,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V7": {
+    "psi": 0.15783816220274396,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V8": {
+    "psi": 0.1170267712377809,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V20": {
+    "psi": 0.10109698639855695,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V6": {
+    "psi": 0.09637881325543464,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V27": {
+    "psi": 0.08337129782679166,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V10": {
+    "psi": 0.07777874142181317,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V14": {
+    "psi": 0.07505237644358553,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V12": {
+    "psi": 0.06742132152687959,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V17": {
+    "psi": 0.05369177644528573,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V9": {
+    "psi": 0.05312208804648347,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V18": {
+    "psi": 0.04857081467533657,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V19": {
+    "psi": 0.030948798904731657,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V2": {
+    "psi": 0.028696325875245732,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V13": {
+    "psi": 0.01892858629516495,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "V16": {
+    "psi": 0.008080020199075503,
+    "alert": false,
+    "missing_rate": 0.0
+  },
+  "Amount": {
+    "psi": 0.002958646645251571,
+    "alert": false,
+    "missing_rate": 0.0
+  }
+}

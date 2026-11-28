@@ -1,0 +1,16 @@
+test_drift_handles_out_of_range_and_null (test_system.DecisionTests.test_drift_handles_out_of_range_and_null) ... ok
+test_threshold_ties_respect_budget (test_system.DecisionTests.test_threshold_ties_respect_budget) ... ok
+test_windows_do_not_share_boundary_seconds (test_system.DecisionTests.test_windows_do_not_share_boundary_seconds) ... ok
+test_bad_fields (test_system.ServiceTests.test_bad_fields) ... ok
+test_explicit_nulls (test_system.ServiceTests.test_explicit_nulls) ... ok
+test_extreme_but_valid (test_system.ServiceTests.test_extreme_but_valid) ... ok
+test_health (test_system.ServiceTests.test_health) ... ok
+test_malformed_media_and_size (test_system.ServiceTests.test_malformed_media_and_size) ... ok
+test_missing_artifact (test_system.ServiceTests.test_missing_artifact) ... ok
+test_rest_matches_saved_model (test_system.ServiceTests.test_rest_matches_saved_model) ... ok
+test_runtime_fallback (test_system.ServiceTests.test_runtime_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 1.038s
+
+OK

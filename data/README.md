@@ -1,0 +1,1 @@
+Run `python -m src.data_pipeline` at the project root to fetch creditcard.csv from the TensorFlow public mirror. The script checks the SHA-256 hash before replacing the local copy. The raw file is excluded from the repository. See the main README for dataset attribution.
