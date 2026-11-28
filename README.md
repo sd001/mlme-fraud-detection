@@ -89,16 +89,4 @@ python -m src.monitor data/test_window.csv
 
 results/test_drift.json contains this held-out comparison. The monitor reports PSI, missing rates, and flags PSI ≥ 0.25. The report specifies proposed window sizes, consecutive-window alert rules, delayed-label checks and response actions. Alert routing and review-queue integration belong to the deployment.
 
-## Regenerate the submission PDF
 
-```bash
-python -m pip install -r report/requirements.txt
-python report/build.py --student-id YOUR_ID --name "Your Full Name" --repo "https://github.com/YOUR_ACCOUNT/YOUR_PROJECT"
-```
-
-The report generator reads the saved metrics, labels the evidence, applies the assignment filename convention, and embeds your public repository URL on the title page and in Section 6. Replace the command arguments with your details. The benchmark records the CPU and runtime for inclusion in the report. The assignment calls for uploading the consolidated PDF to the LMS.
-
-## Sources
-
-- [Credit Card Fraud Detection, ULB Machine Learning Group and Worldline](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
-- [TensorFlow public mirror and dataset attribution](https://www.tensorflow.org/tutorials/structured_data/imbalanced_data)
